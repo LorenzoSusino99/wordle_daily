@@ -1,0 +1,12 @@
+[ {
+  "username" : "Marco",
+  "password" : "marco",
+  "score" : 14.0,
+  "playedGames" : 0,
+  "gamesWon" : 0,
+  "winPercentage" : 0,
+  "actualStreak" : 0,
+  "longestStreak" : 0,
+  "lastSecretWord" : "",
+  "guessDistribution" : [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+} ]

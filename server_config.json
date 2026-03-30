@@ -1,0 +1,6 @@
+{
+  "ip": "localhost",
+  "port": "1030",
+  "multicastIp": "224.0.0.1",
+  "multicastPort": "1031"
+}
